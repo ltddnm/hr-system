@@ -1,0 +1,4 @@
+company.db
+__pycache__/
+photos/*.jpg
+photos/*.png
